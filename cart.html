@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cart | Campus Brew</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="images/logo.png" alt="Campus Brew logo, a coffee cup with steam" width="44" height="44"><span>Campus Brew</span></a>
+  <nav aria-label="Main navigation">
+    <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="menu.html">Menu</a></li><li><a href="cart.html" class="active" aria-current="page">Cart</a></li><li><a href="contact.html">Contact</a></li></ul>
+  </nav>
+</header>
+<main>
+<section class="form-page">
+  <h1>Your cart</h1>
+  <p>Choose your drink, how you will pay and where we should meet you.</p>
+  <form action="thanks.html" method="get">
+    <fieldset>
+      <legend>Your order (choose hot or cold, then how many)</legend>
+      <div class="order-row">
+        <label for="q-espresso">Campus Espresso <span>&#8369;70</span></label>
+        <select id="t-espresso" name="espresso-temp" aria-label="Hot or cold for Campus Espresso">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-espresso" name="espresso" min="0" max="20" value="0" aria-label="Quantity of Campus Espresso">
+      </div>
+      <div class="order-row">
+        <label for="q-americano">Americano <span>&#8369;80</span></label>
+        <select id="t-americano" name="americano-temp" aria-label="Hot or cold for Americano">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-americano" name="americano" min="0" max="20" value="0" aria-label="Quantity of Americano">
+      </div>
+      <div class="order-row">
+        <label for="q-cappuccino">Cappuccino <span>&#8369;100</span></label>
+        <select id="t-cappuccino" name="cappuccino-temp" aria-label="Hot or cold for Cappuccino">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-cappuccino" name="cappuccino" min="0" max="20" value="0" aria-label="Quantity of Cappuccino">
+      </div>
+      <div class="order-row">
+        <label for="q-latte">Café Latte <span>&#8369;110</span></label>
+        <select id="t-latte" name="latte-temp" aria-label="Hot or cold for Café Latte">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-latte" name="latte" min="0" max="20" value="0" aria-label="Quantity of Café Latte">
+      </div>
+      <div class="order-row">
+        <label for="q-macchiato">Caramel Macchiato <span>&#8369;130</span></label>
+        <select id="t-macchiato" name="macchiato-temp" aria-label="Hot or cold for Caramel Macchiato">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-macchiato" name="macchiato" min="0" max="20" value="0" aria-label="Quantity of Caramel Macchiato">
+      </div>
+      <div class="order-row">
+        <label for="q-mocha">Mocha <span>&#8369;125</span></label>
+        <select id="t-mocha" name="mocha-temp" aria-label="Hot or cold for Mocha">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-mocha" name="mocha" min="0" max="20" value="0" aria-label="Quantity of Mocha">
+      </div>
+      <div class="order-row">
+        <label for="q-spanish">Spanish Latte <span>&#8369;125</span></label>
+        <select id="t-spanish" name="spanish-temp" aria-label="Hot or cold for Spanish Latte">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-spanish" name="spanish" min="0" max="20" value="0" aria-label="Quantity of Spanish Latte">
+      </div>
+      <div class="order-row">
+        <label for="q-iced">Iced Coffee <span>&#8369;90</span></label>
+        <select id="t-iced" name="iced-temp" aria-label="Hot or cold for Iced Coffee">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-iced" name="iced" min="0" max="20" value="0" aria-label="Quantity of Iced Coffee">
+      </div>
+      <div class="order-row">
+        <label for="q-vanilla">Vanilla Latte <span>&#8369;120</span></label>
+        <select id="t-vanilla" name="vanilla-temp" aria-label="Hot or cold for Vanilla Latte">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-vanilla" name="vanilla" min="0" max="20" value="0" aria-label="Quantity of Vanilla Latte">
+      </div>
+      <div class="order-row">
+        <label for="q-hazelnut">Hazelnut Latte <span>&#8369;120</span></label>
+        <select id="t-hazelnut" name="hazelnut-temp" aria-label="Hot or cold for Hazelnut Latte">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-hazelnut" name="hazelnut" min="0" max="20" value="0" aria-label="Quantity of Hazelnut Latte">
+      </div>
+      <div class="order-row">
+        <label for="q-matcha">Matcha Latte <span>&#8369;130</span></label>
+        <select id="t-matcha" name="matcha-temp" aria-label="Hot or cold for Matcha Latte">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-matcha" name="matcha" min="0" max="20" value="0" aria-label="Quantity of Matcha Latte">
+      </div>
+      <div class="order-row">
+        <label for="q-coldbrew">Cold Brew <span>&#8369;115</span></label>
+        <select id="t-coldbrew" name="coldbrew-temp" aria-label="Hot or cold for Cold Brew">
+          <option>Hot</option>
+          <option>Cold</option>
+        </select>
+        <input type="number" id="q-coldbrew" name="coldbrew" min="0" max="20" value="0" aria-label="Quantity of Cold Brew">
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Payment and location</legend>
+      <label for="pay">Mode of payment</label>
+      <select id="pay" name="payment" required>
+        <option value="">Choose one</option>
+        <option>Cash on pickup</option>
+        <option>GCash</option>
+        <option>Card</option>
+      </select>
+      <label for="loc">Location on campus</label>
+      <input type="text" id="loc" name="location" list="spots" placeholder="Where should we meet you?" required>
+      <datalist id="spots">
+        <option value="Main library entrance">
+        <option value="Engineering building lobby">
+        <option value="Student center">
+        <option value="Gymnasium">
+        <option value="Campus gate">
+      </datalist>
+    </fieldset>
+    <div class="actions">
+      <a class="button secondary" href="menu.html">Cancel</a>
+      <button type="submit">Proceed to checkout</button>
+    </div>
+  </form>
+</section>
+</main>
+<footer class="site-footer">
+  <p>Campus Brew &middot; Student coffee shop, Adamson University</p>
+  <p>Open Monday to Friday, 7:00 AM to 6:00 PM &middot; <a href="contact.html">Contact us</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Campus Brew</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="images/logo.png" alt="Campus Brew logo, a coffee cup with steam" width="44" height="44"><span>Campus Brew</span></a>
+  <nav aria-label="Main navigation">
+    <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="menu.html">Menu</a></li><li><a href="cart.html">Cart</a></li><li><a href="contact.html" class="active" aria-current="page">Contact</a></li></ul>
+  </nav>
+</header>
+<main>
+<section class="form-page">
+  <h1>Contact us</h1>
+  <p>Questions, feedback or a group order? Send us a message.</p>
+  <form action="thanks.html" method="get">
+    <label for="name">Your name</label>
+    <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" required>
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+    <label for="topic">Topic</label>
+    <select id="topic" name="topic">
+      <option>Order question</option>
+      <option>Feedback</option>
+      <option>Group or event order</option>
+      <option>Other</option>
+    </select>
+    <label for="msg">Message</label>
+    <textarea id="msg" name="message" rows="6" placeholder="How can we help?" required></textarea>
+    <button type="submit">Send message</button>
+  </form>
+</section>
+</main>
+<footer class="site-footer">
+  <p>Campus Brew &middot; Student coffee shop, Adamson University</p>
+  <p>Open Monday to Friday, 7:00 AM to 6:00 PM &middot; <a href="contact.html">Contact us</a></p>
+</footer>
+</body>
+</html>
